@@ -38,6 +38,66 @@ RESULTS_DIR = Path(__file__).parent / "results"
 
 st.set_page_config(page_title="Prompt Engineering Lab", page_icon="??", layout="wide")
 
+# Presentation only. All experiment controls remain native Streamlit widgets.
+st.markdown("""
+<style>
+:root { color-scheme: dark; }
+.stApp {
+    background: radial-gradient(ellipse at 90% 0%, #39131a 0, transparent 45%), #09090d;
+    color: #f4f1f3;
+}
+[data-testid="stSidebar"] {
+    background: #111116;
+    border-right: 1px solid #46202a;
+}
+[data-testid="stSidebar"] h2 { color: #ff526b; }
+h1, h2, h3 { color: #faf5f6; letter-spacing: -.025em; }
+h1 { border-left: 5px solid #f02d4d; padding-left: 20px !important; }
+[data-testid="stCaptionContainer"] { color: #c7b9bf; }
+[data-testid="stTextInput"] input {
+    background: #1b1720; color: #faf5f6; border-color: #60404c;
+}
+[data-testid="stFileUploader"] section {
+    background: #171219; border: 1px dashed #b44860; border-radius: 18px;
+}
+[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #21131a, #131218);
+    border: 1px solid #542333; border-radius: 16px; padding: 20px;
+}
+[data-testid="stMetricValue"] { color: #ff657d; }
+[data-testid="stButton"] button, [data-testid="stDownloadButton"] button {
+    background: #21141b; color: #fff4f6; border: 1px solid #a73b53;
+    border-radius: 10px; transition: transform .18s ease, background .18s ease;
+}
+[data-testid="stButton"] button[kind="primary"] {
+    background: #c51f3e; border-color: #f6516e;
+}
+[data-testid="stButton"] button:hover:not(:disabled),
+[data-testid="stDownloadButton"] button:hover:not(:disabled) {
+    background: #a91e3a; color: white; transform: translateY(-2px);
+}
+button:focus-visible, input:focus-visible {
+    outline: 3px solid #ff8da0 !important; outline-offset: 3px;
+}
+[data-baseweb="tab-list"] { gap: 12px; border-bottom: 1px solid #542333; }
+[data-baseweb="tab"] { color: #d7c5cc; padding: 12px 18px; }
+[data-baseweb="tab"][aria-selected="true"] { color: #ff657d; }
+[data-baseweb="tab-highlight"] { background: #ef3d5d; }
+[data-testid="stExpander"] { background: #131116; border-color: #542333; }
+[data-testid="stProgressBar"] [role="progressbar"] { accent-color: #ef3d5d; }
+[data-testid="stMainBlockContainer"] { animation: lab-appear .45s ease-out both; }
+@keyframes lab-appear {
+    from { opacity: .5; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important; transition: none !important; transform: none !important;
+    }
+}
+</style>
+""", unsafe_allow_html=True)
+
 # ---------------------------------------------------------------------------
 # Session state (keeps data while the user clicks around)
 # ---------------------------------------------------------------------------
