@@ -1,0 +1,11 @@
+technique_id,technique,provider,model,timestamp,text,seconds,error,words,accuracy,completeness,faithfulness,clarity,instructions
+A1,Zero-shot,ChatGPT,demo,2026-12-11T01:09:01,[DEMO ChatGPT] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A1,Zero-shot,Gemini,demo,2026-12-11T01:09:01,[DEMO Gemini] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A2,Role prompting,ChatGPT,demo,2026-12-11T01:09:01,[DEMO ChatGPT] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A2,Role prompting,Gemini,demo,2026-12-11T01:09:01,[DEMO Gemini] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A3,Structured output + constraints,ChatGPT,demo,2026-12-11T01:09:01,[DEMO ChatGPT] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A3,Structured output + constraints,Gemini,demo,2026-12-11T01:09:01,[DEMO Gemini] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A4,Chain-of-thought,ChatGPT,demo,2026-12-11T01:09:01,[DEMO ChatGPT] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A4,Chain-of-thought,Gemini,demo,2026-12-11T01:09:01,[DEMO Gemini] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A5,Few-shot,ChatGPT,demo,2026-12-11T01:09:01,[DEMO ChatGPT] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
+A5,Few-shot,Gemini,demo,2026-12-11T01:09:01,[DEMO Gemini] This is a sample summary. Turn off Demo mode and add your API keys to get real model outputs.,0.2,,21,,,,,
